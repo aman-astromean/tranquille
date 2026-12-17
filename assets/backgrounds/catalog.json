@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "policy": "Human-created works only. Candidates must pass provenance, rights, composition and asset verification before activation. Credit all creators. Record modifications and retain applicable license terms.",
+  "items": [
+    {
+      "id": "kamakura-crossing",
+      "title": "Kamakura Crossing",
+      "creator": "Alexandar Vujadinovic",
+      "year": 2016,
+      "kind": "photography",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_small_railway_crossing_in_Kamakura,_Japan.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "status": "candidate",
+      "provenance": "Own work; camera EXIF dated 2016"
+    },
+    {
+      "id": "night-rain",
+      "title": "Night Rain at Karasaki",
+      "creator": "Utagawa Hiroshige",
+      "kind": "woodblock print",
+      "source": "The Metropolitan Museum of Art",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/36531",
+      "license": "Public domain",
+      "status": "candidate",
+      "provenance": "Historical Edo-period artwork"
+    },
+    {
+      "id": "mountain-stillness",
+      "title": "Travellers on a mountain path at night",
+      "creator": "Utagawa Hiroshige",
+      "kind": "woodblock print",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hiroshige_Travellers_on_a_mountain_path_at_night.jpg",
+      "license": "Public domain",
+      "status": "candidate",
+      "provenance": "Historical work; digital file uploaded 2005"
+    },
+    {
+      "id": "rainy-evening",
+      "title": "A dike on a rainy evening",
+      "creator": "Utagawa Hiroshige",
+      "kind": "woodblock print",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hiroshige_A_dike_on_a_rainy_evening.jpg",
+      "license": "Public domain",
+      "status": "candidate",
+      "provenance": "Historical work; digital file uploaded 2005"
+    },
+    {
+      "id": "tokyo-after-dark",
+      "title": "Tokyo After Dark",
+      "creator": "Willian Justen de Vasconcellos",
+      "year": 2023,
+      "kind": "photography",
+      "source": "Unsplash",
+      "sourceUrl": "https://unsplash.com/photos/a-city-street-at-night-with-a-train-on-the-tracks-Rcf-iqR98PY",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "status": "candidate",
+      "provenance": "Named photographer; Sony ILCE-7C camera metadata",
+      "restriction": "Application background only; review before standalone library redistribution"
+    },
+    {
+      "id": "midnight-tokyo",
+      "title": "Midnight Tokyo",
+      "creator": "Georgi Tashkin",
+      "year": 2025,
+      "kind": "photography",
+      "source": "Pexels",
+      "sourceUrl": "https://www.pexels.com/photo/tokyo-nightlife-and-trains-in-japan-31419069/",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "status": "candidate",
+      "provenance": "Named photographer; further provenance review before publication",
+      "restriction": "Application background only; no standalone wallpaper redistribution"
+    }
+  ]
+}
